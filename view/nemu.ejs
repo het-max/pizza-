@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pizza Menu</title>
+</head>
+<body>
+  <h1>Pizza Menu</h1>
+  <a href="/add">Add New Pizza</a>
+  <ul>
+    <% pizzas.forEach(pizza => { %>
+      <li><%= pizza.name %> - ₹<%= pizza.price %> [<%= pizza.size %>]</li>
+    <% }) %>
+  </ul>
+</body>
+</html>
